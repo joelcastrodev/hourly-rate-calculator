@@ -1,0 +1,7 @@
+   {
+     "target_annual_income": 60000000,
+     "annual_expenses": 12000000,
+     "tax_rate_percent": 15,
+     "billable_hours_per_year": 1200,
+     "currency": "COP"
+   }
