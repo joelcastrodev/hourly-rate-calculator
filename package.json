@@ -1,12 +1,19 @@
 {
   "name": "hourly-rate-calculator",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A CLI tool that helps freelancers calculate their real hourly rate based on expenses, taxes, and billable hours.",
+  "main": "src/calculator.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/calculator.js data/sample-input.json",
+    "test": "node tests/test.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "keywords": [
+    "cli",
+    "freelance",
+    "calculator",
+    "nodejs",
+    "zero-dependencies"
+  ],
+  "author": "Joel Castro",
+  "license": "MIT"
 }
